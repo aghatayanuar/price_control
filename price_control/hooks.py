@@ -145,6 +145,13 @@ app_license = "mit"
 # 	}
 # }
 
+doc_events = {
+    "Item Price": {
+        "after_insert": "price_control.price_control.doctype.item_price_ledger.item_price_ledger.log_item_price_insert",
+        "on_update": "price_control.price_control.doctype.item_price_ledger.item_price_ledger.log_item_price_update"
+    }
+}
+
 # Scheduled Tasks
 # ---------------
 

@@ -1,0 +1,155 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-16 16:40:37.034468",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_section",
+  "item_code",
+  "item_name",
+  "column_break_lequ",
+  "price_list",
+  "uom",
+  "current_price_section",
+  "current_rate",
+  "column_break_mjgr",
+  "last_update_on",
+  "price_adjustment_section",
+  "price_difference",
+  "apply_price_change",
+  "column_break_ozmd",
+  "new_rate",
+  "column_break_jzbd",
+  "remark",
+  "section_break_luvt",
+  "price_change_history"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item"
+  },
+  {
+   "fetch_from": "item_code.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "label": "Price List",
+   "options": "Price List"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "UOM",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "column_break_lequ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item_section",
+   "fieldtype": "Section Break",
+   "label": "Item"
+  },
+  {
+   "fieldname": "current_price_section",
+   "fieldtype": "Section Break",
+   "label": "Current Price"
+  },
+  {
+   "fieldname": "current_rate",
+   "fieldtype": "Float",
+   "label": "Current Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mjgr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_update_on",
+   "fieldtype": "Date",
+   "label": "Last Update On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "price_adjustment_section",
+   "fieldtype": "Section Break",
+   "label": "Price Adjustment"
+  },
+  {
+   "fieldname": "price_difference",
+   "fieldtype": "Float",
+   "label": "Price Difference"
+  },
+  {
+   "fieldname": "column_break_ozmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "new_rate",
+   "fieldtype": "Float",
+   "label": "New Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "apply_price_change",
+   "fieldtype": "Button",
+   "label": "Apply Price Change"
+  },
+  {
+   "fieldname": "column_break_jzbd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_luvt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "price_change_history",
+   "fieldtype": "Table",
+   "label": "Price Change History",
+   "options": "Item Price Control History"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-12-17 16:27:22.980325",
+ "modified_by": "Administrator",
+ "module": "Price Control",
+ "name": "Item Price Control",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
